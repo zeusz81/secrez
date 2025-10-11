@@ -24,10 +24,10 @@ importers:
   packages/core:
     dependencies:
       '@secrez/crypto':
-        specifier: workspace:~1.0.4
+        specifier: workspace:~1.0.5
         version: link:../crypto
       '@secrez/utils':
-        specifier: workspace:~1.0.4
+        specifier: workspace:~1.0.5
         version: link:../utils
       fs-extra:
         specifier: ^9.1.0
@@ -58,8 +58,8 @@ importers:
   packages/crypto:
     dependencies:
       base-x:
-        specifier: ^3.0.10
-        version: 3.0.10
+        specifier: ^3.0.11
+        version: 3.0.11
       byte-base64:
         specifier: ^1.1.0
         version: 1.1.0
@@ -77,7 +77,7 @@ importers:
         version: 1.0.3
     devDependencies:
       '@secrez/utils':
-        specifier: workspace:~1.0.4
+        specifier: workspace:~1.0.5
         version: link:../utils
       chai:
         specifier: ^4.5.0
@@ -108,7 +108,7 @@ importers:
         version: 2.1.0
     devDependencies:
       '@secrez/utils':
-        specifier: workspace:~1.0.4
+        specifier: workspace:~1.0.5
         version: link:../utils
       chai:
         specifier: ^4.5.0
@@ -126,13 +126,13 @@ importers:
   packages/fs:
     dependencies:
       '@secrez/core':
-        specifier: workspace:~1.0.5
+        specifier: workspace:~1.0.6
         version: link:../core
       '@secrez/crypto':
-        specifier: workspace:~1.0.4
+        specifier: workspace:~1.0.5
         version: link:../crypto
       '@secrez/utils':
-        specifier: workspace:~1.0.4
+        specifier: workspace:~1.0.5
         version: link:../utils
       command-line-args:
         specifier: ^5.2.1
@@ -166,19 +166,19 @@ importers:
   packages/secrez:
     dependencies:
       '@secrez/core':
-        specifier: workspace:~1.0.5
+        specifier: workspace:~1.0.6
         version: link:../core
       '@secrez/crypto':
-        specifier: workspace:~1.0.4
+        specifier: workspace:~1.0.5
         version: link:../crypto
       '@secrez/eth':
-        specifier: workspace:~0.0.4
+        specifier: workspace:~0.0.5
         version: link:../eth
       '@secrez/fs':
-        specifier: workspace:~1.0.7
+        specifier: workspace:~1.0.8
         version: link:../fs
       '@secrez/utils':
-        specifier: workspace:~1.0.4
+        specifier: workspace:~1.0.5
         version: link:../utils
       case:
         specifier: ^1.6.3
@@ -251,8 +251,8 @@ importers:
   packages/test-helpers:
     dependencies:
       base-x:
-        specifier: ^3.0.10
-        version: 3.0.10
+        specifier: ^3.0.11
+        version: 3.0.11
       chai:
         specifier: ^4.5.0
         version: 4.5.0
@@ -785,8 +785,8 @@ packages:
   balanced-match@1.0.2:
     resolution: {integrity: sha512-3oSeUO0TMV67hN1AmbXsK4yaqU7tjiHlbxRDZOpH0KW9+CeX4bRAaX0Anxt0tx2MrpRpWwQaPwIlISEJhYU5Pw==}
 
-  base-x@3.0.10:
-    resolution: {integrity: sha512-7d0s06rR9rYaIWHkpfLIFICM/tkSVdoPC9qYAQRpxn9DdKNWNsKC0uk++akckyLq16Tx2WIinnZ6WRriAt6njQ==}
+  base-x@3.0.11:
+    resolution: {integrity: sha512-xz7wQ8xDhdyP7tQxwdteLYeFfS68tSMNCZ/Y37WJ4bhGfKPpqEIlmIyueQHqOyoPhE6xNUqjzRr8ra0eF9VRvA==}
 
   base58@2.0.1:
     resolution: {integrity: sha512-qK6gt2fMSxN2xGOi+btI5oAnXL+vEq0AsHWHhf5jfm2hE6MwmW+2414qF96utV3Xfg3En8hEA9Q4lif4lbXcgw==}
@@ -842,7 +842,7 @@ packages:
     resolution: {integrity: sha512-0TS1jicxdU09dwJMNZtVAfzPi6Q6QeN0pM1Fkzrjn+XYHvzMKPU3pHVpva+769iNVSfIYWf7LJ6WR+BuuMf8cA==}
 
   buffer-equal@0.0.1:
-    resolution: {integrity: sha1-kbx0sR6kBbyRa8aqkI+q+ltKrEs=}
+    resolution: {integrity: sha512-RgSV6InVQ9ODPdLWJ5UAqBqJBOg370Nz6ZQtRzpt6nUjc8v0St97uJ4PYC6NztqIScrAXafKM3mZPMygSe1ggA==}
     engines: {node: '>=0.4.0'}
 
   buffer-xor@1.0.3:
@@ -962,7 +962,7 @@ packages:
     resolution: {integrity: sha512-T0+barUSQRTUQASh8bx02dl+DhF54GtIDY13Y3m9oWTklKbb3Wv974meRpeZ3lp1JpLVECWWNHC4vaG2XHXouQ==}
 
   concat-map@0.0.1:
-    resolution: {integrity: sha1-2Klr13/Wjfd5OnMDajug1UBdR3s=}
+    resolution: {integrity: sha512-/Srv4dswyQNBfohGpz9o6Yb3Gz3SrUDqBH5rTuhGR7ahtlbYKnVxw2bCFMRljaA7EXHaXZ8wsHdodFvbkhKmqg==}
 
   convert-source-map@1.9.0:
     resolution: {integrity: sha512-ASFBup0Mz1uyiIjANan1jzLQami9z1PoYSZCiiYW2FczPbenXc45FZdBZLzOT+r6+iciuEModtmCti+hjaAk0A==}
@@ -2024,6 +2024,7 @@ packages:
   phin@3.7.1:
     resolution: {integrity: sha512-GEazpTWwTZaEQ9RhL7Nyz0WwqilbqgLahDM3D0hxWwmVDI52nXEybHqiN6/elwpkJBhcuj+WbBu+QfT0uhPGfQ==}
     engines: {node: '>= 8'}
+    deprecated: Package no longer supported. Contact Support at https://www.npmjs.com/support for more info.
 
   picocolors@1.1.1:
     resolution: {integrity: sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA==}
@@ -3172,7 +3173,7 @@ snapshots:
 
   balanced-match@1.0.2: {}
 
-  base-x@3.0.10:
+  base-x@3.0.11:
     dependencies:
       safe-buffer: 5.2.1
 
@@ -3225,7 +3226,7 @@ snapshots:
 
   bs58@4.0.1:
     dependencies:
-      base-x: 3.0.10
+      base-x: 3.0.11
 
   bs58check@2.1.2:
     dependencies:
