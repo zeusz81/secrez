@@ -19,7 +19,7 @@
     "isbinaryfile": "^4.0.10",
     "lodash": "^4.17.21",
     "play-sound": "^1.1.6",
-    "yaml": "^1.10.2"
+    "yaml": "^1.10.3"
   },
   "devDependencies": {
     "@secrez/test-helpers": "workspace:~2.0.1",
