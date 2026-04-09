@@ -29,7 +29,7 @@
     "inquirer": "^7.3.3",
     "inquirer-command-prompt": "^0.1.0",
     "jimp": "^0.13.0",
-    "lodash": "^4.17.21",
+    "lodash": "^4.18.1",
     "otplib": "^12.0.1",
     "qrcode": "^1.5.4",
     "qrcode-reader": "^1.0.4",
